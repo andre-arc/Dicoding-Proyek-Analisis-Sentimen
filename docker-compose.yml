@@ -1,0 +1,7 @@
+services:
+  sentimen:
+    build: .
+    ports:
+      - "8888:8888"
+    volumes:
+      - .:/app   # notebook & dataset persist ke host
